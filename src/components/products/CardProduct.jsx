@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import ProductFormModal from '../ProductFormModal';
+import ProductFormModal from '../ui/ProductFormModal';
 import {
   Rating,
   Card,

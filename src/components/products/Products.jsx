@@ -6,7 +6,7 @@ import ProductCard from "./CardProduct";
 import useFetch from "../../hooks/useFetch";
 import CircularProgress from "@mui/material/CircularProgress";
 import Button from "@mui/material/Button";
-import ProductFormModal from "../ProductFormModal";
+import ProductFormModal from "../ui/ProductFormModal";
 import { useToast } from "../../contexts/ToastContext";
 import { motion } from "framer-motion";
 import reducer from "../../reducers/CardReducer";

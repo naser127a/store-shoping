@@ -1,7 +1,7 @@
 import './App.css';
 import Navbar from './components/layout/Navbar';
 import AppRoutes from './routes/AppRoutes';
-import ErrorBoundary from './components/ErrorBoundary';
+import ErrorBoundary from './components/ui/ErrorBoundary';
 
 
 function App() {

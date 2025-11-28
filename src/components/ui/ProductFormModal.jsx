@@ -2,7 +2,7 @@
 import { Modal, Box, TextField, Button, Typography } from '@mui/material';
 import { useForm } from 'react-hook-form';
 import { useEffect } from 'react';
-import { useToast } from '../contexts/ToastContext';
+import { useToast } from '../../contexts/ToastContext';
 
 export default function ProductFormModal({
   open,

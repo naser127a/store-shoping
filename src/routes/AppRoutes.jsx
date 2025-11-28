@@ -2,7 +2,7 @@ import { Routes, Route } from 'react-router-dom';
 import Products from '../components/products/Products';
 import CartDetails  from '../components/cart/CartDetails';
 import ProductDetails from '../components/products/ProductDetails';
-import Home from '../components/Home';
+import Home from '../pages/Home';
 import Profile from '../pages/Profile';
 import Login from '../pages/Login';
 import Register from '../pages/Register';
