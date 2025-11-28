@@ -1,0 +1,61 @@
+.clock-container {
+  text-align: center;
+  width: 280px;
+  padding: 25px;
+  margin: 50px auto;
+  border-radius: 15px;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.6s ease-in-out;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+}
+
+/* 🕶️ الوضع الليلي */
+.night {
+  background: linear-gradient(135deg, #0a043c, #2a0944, #3b185f);
+  animation: nightGradient 10s infinite alternate ease-in-out;
+}
+
+@keyframes nightGradient {
+  0% {
+    background: linear-gradient(135deg, #0a043c, #2a0944, #3b185f);
+  }
+
+  100% {
+    background: linear-gradient(135deg, #1a1a40, #301b3f, #3a2b74);
+  }
+}
+
+/* ☀️ الوضع النهاري */
+.day {
+  background: linear-gradient(135deg, #f7b733, #fc4a1a, #fceabb);
+  animation: dayGradient 10s infinite alternate ease-in-out;
+}
+
+@keyframes dayGradient {
+  0% {
+    background: linear-gradient(135deg, #f7b733, #fc4a1a, #fceabb);
+  }
+
+  100% {
+    background: linear-gradient(135deg, #ffe259, #ffa751, #fddb92);
+  }
+}
+
+h2 {
+  margin-bottom: 10px;
+  font-size: 22px;
+  color: #fff;
+}
+
+.time {
+  font-size: 40px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin: 10px 0;
+}
+
+p {
+  font-size: 14px;
+  color: #f1f1f1;
+}
